@@ -12,6 +12,11 @@ We explicitly try to keep things simple by having the user deal with the
 intricacies of the actual release process, this keeps the action relatively lean
 and understandable without limiting the useability to a few languages.
 
+
+> [!CAUTION]
+> This is a mirror of https://github.com/RonaldPhilipsen/semversie
+> The goal is to be able to debug things without having to touch the immutable releases in that repository.
+
 ## Usage (GitHub Actions)
 
 Example workflow snippet that runs the action and exposes the computed version
