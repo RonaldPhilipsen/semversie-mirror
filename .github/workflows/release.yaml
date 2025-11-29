@@ -27,6 +27,14 @@ jobs:
         uses: actions/setup-node@v6
         with:
           node-version: '24'
+      - uses: actions/cache@v2
+        id: cache
+        with:
+          path: |
+            **/node_modules
+          key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
+          restore-keys: |
+            ${{ runner.os }}-node-
       - name: setup dependencies
         timeout-minutes: 5
         run: npm install
@@ -52,6 +60,14 @@ jobs:
         uses: actions/setup-node@v6
         with:
           node-version: '24'
+      - uses: actions/cache@v2
+        id: cache
+        with:
+          path: |
+            **/node_modules
+          key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
+          restore-keys: |
+            ${{ runner.os }}-node-
       - name: install dependencies
         run: |
           npm install
